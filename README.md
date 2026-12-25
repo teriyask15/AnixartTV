@@ -3,6 +3,8 @@
 Нативный Android TV клиент Anixart на **Kotlin + Android Views + Media3 ExoPlayer**.
 Оптимизирован для **Яндекс.ТВ (YaOS, Android 11, MediaTek MT9256, 1.5–2 ГБ ОЗУ)** и других телевизоров / приставок на Android TV и Google TV.
 
+> 🤖 Приложение полностью создано с помощью нейросети.
+
 ## Возможности
 
 - **10-foot интерфейс под пульт (D-Pad):** крупная типографика, левое меню разделов, контрастная розово-малиновая рамка фокуса (`#F43F5E`) и плавное увеличение карточек.
@@ -21,22 +23,11 @@
   - Сохранение позиции просмотра локально для мгновенного продолжения.
 - **Автообновление APK прямо на ТВ** через GitHub Releases (`FileProvider`).
 
-## Как собрать готовый APK через GitHub Actions
+## Скачать
 
-Локально Android SDK / Java не требуются — сборка настроена в [build-apk.yml](.github/workflows/build-apk.yml):
+Готовый `AnixartTV.apk` доступен в разделе **[Releases](https://github.com/teriyask15/AnixartTV/releases/latest)**.
 
-1. Создайте репозиторий на GitHub (например, `username/AnixartTV`) и отправьте туда этот проект:
-   ```bash
-   git remote add origin https://github.com/username/AnixartTV.git
-   git push -u origin main
-   ```
-2. Перейдите во вкладку **Actions** → откройте последний запуск **Build Android TV APK** → скачайте артефакт **`AnixartTV-APK`** (`AnixartTV.apk`).
-3. Для автоматических релизов и обновления прямо в приложении создайте тег версии:
-   ```bash
-   git tag v1.0.0
-   git push origin v1.0.0
-   ```
-   GitHub Actions автоматически создаст Release и прикрепит `AnixartTV.apk`. После этого укажите `username/AnixartTV` в **Настройках** приложения.
+Сборка и публикация новых версий настроены автоматически через GitHub Actions ([build-apk.yml](.github/workflows/build-apk.yml)) при выпуске тегов `v*.*.*`. Автообновление внутри приложения уже привязано к `teriyask15/AnixartTV`.
 
 ## Как установить на телевизор (RAZZ / Яндекс.ТВ / Android TV)
 
