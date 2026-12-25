@@ -52,7 +52,7 @@ class Prefs(context: Context) {
         set(value) = sp.edit().putFloat(KEY_PLAYBACK_SPEED, value.coerceIn(0.25f, 5.0f)).apply()
 
     var updateRepo: String
-        get() = sp.getString(KEY_UPDATE_REPO, "") ?: ""
+        get() = sp.getString(KEY_UPDATE_REPO, DEFAULT_UPDATE_REPO)?.takeIf { it.isNotBlank() } ?: DEFAULT_UPDATE_REPO
         set(value) = sp.edit().putString(KEY_UPDATE_REPO, value.trim()).apply()
 
     val isSignedIn: Boolean
@@ -143,6 +143,7 @@ class Prefs(context: Context) {
         private const val KEY_PROGRESS = "watch_progress"
 
         const val DEFAULT_MIRROR = "https://api-s.anixsekai.com"
+        const val DEFAULT_UPDATE_REPO = "teriyask15/AnixartTV"
         val API_MIRRORS = listOf(
             "https://api-s.anixsekai.com",
             "https://api.anixsekai.com",
