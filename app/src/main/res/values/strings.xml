@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Anixart TV</string>
+    <string name="guest_label">Гость • Вход</string>
+    <string name="loading">Загрузка…</string>
+    <string name="no_results">Ничего не найдено</string>
+    <string name="back">← Назад</string>
+    <string name="watch">Смотреть</string>
+    <string name="close">Закрыть</string>
+    <string name="retry">Повторить</string>
+</resources>
